@@ -1,3 +1,15 @@
+# GitHub Copilot in Codespaces
+
+A working copy of the GitHub Skills exercise for using Copilot in a Codespaces development environment.
+
+Begin with the welcome step. GitHub Actions drives the sequence of course instructions.
+
+## Start here
+
+- [.github/steps/0-welcome.md](.github/steps/0-welcome.md)
+- [.github/workflows/0-welcome.yml](.github/workflows/0-welcome.yml)
+
+
 <header>
 
 <!--
@@ -92,3 +104,7 @@ Get help: [Post in our discussion board](https://github.com/orgs/skills/discussi
 &copy; 2023 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
 </footer>
+
+## License
+
+See the [repository license](LICENSE).
